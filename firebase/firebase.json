@@ -25,6 +25,7 @@
     "bq-notifications": "firebase/firestore-bigquery-export@0.3.3",
     "bq-matches": "firebase/firestore-bigquery-export@0.3.3",
     "bq-app-config": "firebase/firestore-bigquery-export@0.3.3",
-    "bq-claim-verifications": "firebase/firestore-bigquery-export@0.3.3"
+    "bq-claim-verifications": "firebase/firestore-bigquery-export@0.3.3",
+    "bq-claims": "firebase/firestore-bigquery-export@0.3.3"
   }
 }
